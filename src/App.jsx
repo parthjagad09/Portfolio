@@ -16,15 +16,13 @@ const projects = [
     tech: ["React", "JavaScript", "REST API"," Node.js", "Express.js", "MongoDB", "Stripe", "JWT", "Tailwind CSS"],
     live: "https://food-delivery-7phs.vercel.app/",
     code: "https://github.com/parthjagad09/Food-Delivery",
-    // emoji: "🍔",
   },
   {
     title: "Expense Tracker",
     desc: "A personal finance app to log income & expenses, with authentication, dashboards, and clean data visualization to track spending habits.",
-    tech: ["React", "Auth", "Tailwind CSS", "Charts", "JavaScript"],
+    tech: ["React", "Auth", "Tailwind CSS","Express.js","MongoDB", "Charts", "JavaScript"],
     live: "https://expense-tracker-k3a8.vercel.app/login",
     code: "https://github.com/parthjagad09/expense-tracker",
-    // emoji: "💰",
   },
   {
     title: "AI-powered Finance Manager (Spendyx)",
@@ -32,7 +30,6 @@ const projects = [
     tech: ["AI Integration", "Next.js", "Prisma", "Clerk Auth", "Generative AI", "Recharts"],
     live: "https://spendyx.vercel.app/",
     code: "https://github.com/parthjagad09/AI-powered-Finance-Manager",
-    // emoji: "🤖",
   },
   {
     title: "TinyThinkers",
@@ -40,14 +37,12 @@ const projects = [
     tech: ["HTML", "CSS", "PHP", "MYSQL", "JavaScript", "Web", "UI/UX"],
     live: "",
     code: "https://github.com/parthjagad09/TinyThinkers",
-    // emoji: "🧠",
   },
   {
     title: "EPL Dashboard (Power BI)",
     desc: "A comprehensive, interactive data analytics dashboard analyzing English Premier League data (2008–2024). Features intuitive visualizations, dynamic slicers, and performance trends highlighting team strengths, home/away advantages, and match outcomes.",
     tech: ["Power BI", "Data Analytics", "Data Visualization", "DAX"],
     live: "https://app.powerbi.com/links/bYYEtkJhCq?ctid=2145b90d-af2a-43cb-b93b-fa836c9b4b84&pbi_source=linkShare",
-    emoji: "",
   },
 ];
 const experiences = [
@@ -76,7 +71,7 @@ const skills = [
   "SQL",
   "Node.js",
   "Express.js",
-  "Stripe API",       // 🚀 Added from resume
+  "Stripe API",       
   "JWT Auth",
   "HTML5",
   "CSS3",
@@ -91,7 +86,7 @@ const certifications = [
     title: "Internship Experience Parth Jagad",
     issuer: "",
     link: internshipCert,
-    img: internshipCert, 
+    img: internshipCert,
   },
   {
     title: "Java Web Development",
@@ -121,7 +116,7 @@ const certifications = [
     title: "AICTE Project Presentation",
     issuer: "AICTE",
     link: aicteCert,
-    img: aicteCert, // Replace with your image file name
+    img: aicteCert, 
   },
 ];
 const education = [
@@ -131,7 +126,7 @@ const education = [
     duration: "2022 — 2026",
     details: "I am currently pursuing a Bachelor's degree in Computer Engineering at Shah and Anchor Kutchhi Engineering College, Mumbai. I have completed 7 semesters and have a CGPA of 8.72.",
     badge: "Grade: 8.7 CGPA",
-    logo: sakecLogo // 🚀 Changed from 'img' to 'logo' to match JSX!
+    logo: sakecLogo 
   },
   {
     degree: "Higher Secondary Education (HSC)",
@@ -139,7 +134,7 @@ const education = [
     duration: "2020 — 2022",
     details: "Completed higher secondary curriculum with a strong focus on technical preparation, physics, and mathematical logic structures.",
     badge: "HSC",
-    logo: kjLogo // 🚀 Cleaned up filename space to avoid broken paths
+    logo: kjLogo 
   }
 ];
 // Scroll Animation Hook
@@ -174,8 +169,6 @@ const useScrollAnimation = () => {
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
-
-  // Scroll animations for different sections
   const [heroRef, heroVisible] = useScrollAnimation();
   const [aboutRef, aboutVisible] = useScrollAnimation();
   const [projectsRef, projectsVisible] = useScrollAnimation();
@@ -226,7 +219,6 @@ export default function App() {
         ref={heroRef}
       >
         <div className="hero-content">
-          {/* Profile Photo */}
           <div className="profile-photo-container">
             <div className="profile-photo">
               <img src={profileImg} alt="Profile" />
@@ -236,12 +228,6 @@ export default function App() {
           <p className="hello"> Hi, I'm</p>
           <h1>Parth Jagad</h1>
           <h2>Software Engineer | React.js | Node.js | MongoDB | JavaScript | SQL | Java | Rest API | Vue.js | Git | GitHub</h2>
-          <p className="tagline">
-            I build clean, responsive, and user-friendly web applications.
-            Passionate about turning ideas into polished digital experiences.
-            <br />
-            From seamless client-side interfaces to secure authentication layers and production-ready APIs, I focus on turning complex, end-to-end concepts into polished digital products.
-          </p>
           <div className="hero-btns">
             <a href="#projects" className="btn primary">
               View My Work
@@ -249,7 +235,6 @@ export default function App() {
             <a href="#contact" className="btn ghost">
               Get In Touch
             </a>
-            {/* Resume Download */}
             <a
               href="#resume"
               onClick={(e) => {
@@ -283,51 +268,7 @@ export default function App() {
           </div>
         </div>
       </section>
-      {/* EXPERIENCE */}
-<section
-  id="experience"
-  className={`section reveal ${expVisible ? "fade-in" : ""}`}
-  ref={expRef}
->
-  <h3 className="section-title">Experience</h3>
-  <div className="education-timeline">
-    {experiences.map((exp, index) => (
-      <div className="education-item" key={index}>
-        
-        {/* Perfectly Aligned Timeline Dot */}
-        <div className="education-icon-wrapper">
-          <span className="edu-icon">{exp.icon}</span>
-        </div>
-
-        {/* Card Content Box */}
-        <div className="education-content-box">
-          
-          {/* Top Row: Optional Company Logo Frame + Header Meta */}
-          <div className="edu-header-row">
-            
-            <div className="edu-title-details" style={{ width: "100%" }}>
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
-                <h4>{exp.role}</h4>
-                {/* Badge shifted neatly to the far right */}
-                <span className="edu-badge" style={{ margin: 0 }}>{exp.badge}</span>
-              </div>
-              <h5>{exp.company}</h5>
-              <span className="edu-timeline-date">{exp.duration}</span>
-            </div>
-          </div>
-
-          {/* Cleaned & Indented Custom Bullet Points */}
-          <ul className="exp-points-list">
-            {exp.points.map((point, idx) => (
-              <li key={idx}>{point}</li>
-            ))}
-          </ul>
-          
-        </div>
-      </div>
-    ))}
-  </div>
-</section>
+      
       {/* ABOUT */}
       <section
         id="about"
@@ -337,19 +278,62 @@ export default function App() {
         <h3 className="section-title">About Me</h3>
         <div className="about">
           <p>
-            I'm a passionate frontend developer who loves crafting interactive
-            web applications using <strong>React</strong> and{" "}
-            <strong>Vue.js</strong>. I focus on writing clean, maintainable code
-            and delivering seamless user experiences across all devices.
-          </p>
-          <p>
-            From food-delivery platforms to finance trackers and learning apps,
-            I enjoy building products that solve real problems. I'm always
-            exploring new tools and best practices to grow as a developer.
+          Full-Stack Developer who loves bridging the gap between clean user interfaces and robust backend logic. My technical toolkit includes <strong>React, Vue.js, and the MERN stack</strong>—skills I’ve deployed both in industry roles at PromoDome Digital and in building full-scale applications like a Stripe-integrated food delivery platform.
+
+
+          Driven by problem-solving and backed by solid Java/DSA fundamentals, I build web solutions that scale smoothly. I focus on writing clean, maintainable code and delivering seamless user experiences across all devices.
+
+          From food-delivery platforms to finance trackers & learning apps, I enjoy building products that solve real problems. I'm always exploring new technologies & best practices to grow as a developer.
+
+          Off the clock, I’m a massive football fan and player, always channeling the game’s competitive drive and strategic teamwork into my development process.
           </p>
         </div>
       </section>
+      {/* EXPERIENCE */}
+      <section
+        id="experience"
+        className={`section reveal ${expVisible ? "fade-in" : ""}`}
+        ref={expRef}
+      >
+        <h3 className="section-title">Experience</h3>
+        <div className="education-timeline">
+          {experiences.map((exp, index) => (
+            <div className="education-item" key={index}>
 
+              {/* Perfectly Aligned Timeline Dot */}
+              <div className="education-icon-wrapper">
+                <span className="edu-icon">{exp.icon}</span>
+              </div>
+
+              {/* Card Content Box */}
+              <div className="education-content-box">
+
+                {/* Top Row: Optional Company Logo Frame + Header Meta */}
+                <div className="edu-header-row">
+
+                  <div className="edu-title-details" style={{ width: "100%" }}>
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
+                      <h4>{exp.role}</h4>
+                      {/* Badge shifted neatly to the far right */}
+                      <span className="edu-badge" style={{ margin: 0 }}>{exp.badge}</span>
+                    </div>
+                    <h5>{exp.company}</h5>
+                    <span className="edu-timeline-date">{exp.duration}</span>
+                  </div>
+                </div>
+
+                {/* Cleaned & Indented Custom Bullet Points */}
+                <ul className="exp-points-list">
+                  {exp.points.map((point, idx) => (
+                    <li key={idx}>{point}</li>
+                  ))}
+                </ul>
+
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
       {/* PROJECTS */}
       <section
         id="projects"

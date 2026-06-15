@@ -101,9 +101,7 @@ body, .app {
   cursor: pointer; 
 }
 
-/* ==========================================================================
-   HERO SECTION
-   ========================================================================== */
+
 .hero {
   min-height: 95vh;
   display: flex; 
@@ -300,14 +298,13 @@ body, .app {
   border-radius: 4px;
 }
 
-.about p { 
+.about { 
   color: #d1d5db; 
-  line-height: 1.8; 
-  font-size: 1.1rem; 
-  margin-bottom: 1.5rem; 
   max-width: 850px; 
   margin-inline: auto; 
-  text-align: center;
+  margin-bottom: 1.5rem; 
+  
+  /* Container Styling */
   background: var(--bg-surface);
   border: 1px solid var(--card-border);
   backdrop-filter: blur(12px);
@@ -316,17 +313,36 @@ body, .app {
   border-radius: 24px;
 }
 
+
+.about p {
+  line-height: 1.8; 
+  font-size: 1.1rem; 
+  text-align: justify; 
+  margin: 0; 
+}
+@media (max-width: 480px) {
+  .about p {
+    font-size: 0.92rem;      /* Reduces the font size so it fits beautifully */
+    line-height: 1.6;        /* Slightly tightens line height for smaller text */
+    text-align: justify;        /* Prevents huge, ugly gaps between words on narrow widths */
+  }
+  
+  /* Optional: Reduce container padding slightly so text has more room to breathe */
+  .about {
+    padding: 1.5rem; 
+  }
+}
+.about strong {
+  color: #ffffff;
+}
+
 /* ==========================================================================
    PROJECTS CONTAINER
    ========================================================================== */
-/* ==========================================================================
-   FULLY RESPONSIVE PROJECTS GRID & CARDS
-   ========================================================================== */
+
 
 .grid { 
   display: grid; 
-  /* 🚀 FIX: Changed from 320px to 1fr on small screens using a mobile-safe base, 
-     allowing columns to shrink cleanly without breaking screen boundaries */
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
   gap: 2rem; 
   width: 100%;
@@ -415,8 +431,6 @@ body, .app {
   }
 
   .card {
-    /* 🚀 FIX: Reduced left/right card padding so text looks perfect and 
-       never clips past narrow mobile viewports */
     padding: 1.5rem 1.2rem; 
     border-radius: 16px;
   }
@@ -439,10 +453,10 @@ body, .app {
   }
 }
 
-/* 🚀 Handling extra tight viewports (under 350px width) */
+
 @media (max-width: 350px) {
   .card-links {
-    flex-direction: column; /* Stacks buttons vertically to ensure they fit properly */
+    flex-direction: column;
   }
   
   .card-links .btn {
@@ -452,9 +466,7 @@ body, .app {
 /* ==========================================================================
    EXPERIENCE SECTION SPECIFIC LIST STYLING
    ========================================================================= */
-/* ==========================================================================
-   EXPERIENCE SECTION OPTIMIZATIONS
-   ========================================================================== */
+
 
 /* 🚀 FIX: Keeps the outer timeline indicator dot perfectly leveled with the card's top text */
 .education-timeline .education-item .education-icon-wrapper {
@@ -500,13 +512,13 @@ body, .app {
   margin: 1.5rem 0 0 0;
   display: flex;
   flex-direction: column;
-  gap: 0.75rem; /* Creates comfortable reading space between bullet points */
+  gap: 0.75rem; 
 }
 
 .exp-points-list li {
   position: relative;
-  padding-left: 1.4rem; /* Safely opens up space on the left so the text never overlaps the bullet */
-  color: #d1d5db; /* Clean off-white for highly readable bullet content */
+  padding-left: 1.4rem; 
+  color: #d1d5db;
   font-size: 0.96rem;
   line-height: 1.6;
   text-align: left;
@@ -520,7 +532,7 @@ body, .app {
   font-size: 1.3rem;
   position: absolute;
   left: 0.2rem;
-  top: -2px; /* Micro-alignment adjustment to lock the dot to the first line of text */
+  top: -2px; 
 }
 
 /* Mobile responsive safeguards */

@@ -1,6 +1,14 @@
 import React, { useState, useEffect, useRef } from "react";
 import "./App.css";
-
+import profileImg from './Profile.jpg';
+import sakecLogo from './sakec-logo.jpg';
+import kjLogo from './kj-logo.jpeg';
+import internshipCert from './Internship Experience Letter Parth Jagad.png';
+import javaCert from './Parth Jagad Udemy Java.png';
+import pythonCert from './Parth Jagad Udemy Python.png';
+import deloitteCert from './Parth Jagad Deloitte Cert.png';
+import jsCert from './Parth Jagad Java Script.png';
+import aicteCert from './AICTE Parth Jagad.jpg';
 const projects = [
   {
     title: "FoodDel",
@@ -82,38 +90,38 @@ const certifications = [
   {
     title: "Internship Experience Parth Jagad",
     issuer: "",
-    link: "/src/Internship Experience Letter Parth Jagad.png",
-    img: "/src/Internship Experience Letter Parth Jagad.png", // Replace with your image file name
+    link: internshipCert,
+    img: internshipCert, 
   },
   {
     title: "Java Web Development",
     issuer: "Udemy",
-    link: "https://ude.my/UC-1af306d0-4449-4f8d-b61e-6abd453f1cd1",
-    img: "/src/Parth Jagad Udemy Java.png", // Replace with your image file name
+    link: javaCert,
+    img: javaCert,
   },
   {
     title: "Python Web Development",
     issuer: "Udemy",
-    link: "https://ude.my/UC-14863e19-11d8-4272-aa8b-f93476ff3510",
-    img: "/src/Parth Jagad Udemy Python.png", // Replace with your image file name
+    link: pythonCert,
+    img: pythonCert,
   },
   {
     title: "Parth Jagad Deloitte Certificate",
     issuer: "Deloitte",
-    link: "/src/Parth Jagad Deloitte Cert.png",
-    img: "/src/Parth Jagad Deloitte Cert.png", // Replace with your image file name
+    link: deloitteCert,
+    img: deloitteCert,
   },
   {
     title: "Parth Jagad Java Script",
     issuer: "Hacker Rank",
-    link: "/src/Parth Jagad Java Script.png",
-    img: "/src/Parth Jagad Java Script.png", // Replace with your image file name
+    link: jsCert,
+    img: jsCert,
   },
   {
     title: "AICTE Project Presentation",
     issuer: "AICTE",
-    link: "/src/AICTE Parth Jagad.jpg",
-    img: "/src/AICTE Parth Jagad.jpg", // Replace with your image file name
+    link: aicteCert,
+    img: aicteCert, // Replace with your image file name
   },
 ];
 const education = [
@@ -123,7 +131,7 @@ const education = [
     duration: "2022 — 2026",
     details: "I am currently pursuing a Bachelor's degree in Computer Engineering at Shah and Anchor Kutchhi Engineering College, Mumbai. I have completed 7 semesters and have a CGPA of 8.72.",
     badge: "Grade: 8.7 CGPA",
-    logo: "/src/sakec logo.jpg" // 🚀 Changed from 'img' to 'logo' to match JSX!
+    logo: sakecLogo // 🚀 Changed from 'img' to 'logo' to match JSX!
   },
   {
     degree: "Higher Secondary Education (HSC)",
@@ -131,7 +139,7 @@ const education = [
     duration: "2020 — 2022",
     details: "Completed higher secondary curriculum with a strong focus on technical preparation, physics, and mathematical logic structures.",
     badge: "HSC",
-    logo: "/src/kj logo.jpeg" // 🚀 Cleaned up filename space to avoid broken paths
+    logo: kjLogo // 🚀 Cleaned up filename space to avoid broken paths
   }
 ];
 // Scroll Animation Hook
@@ -221,10 +229,7 @@ export default function App() {
           {/* Profile Photo */}
           <div className="profile-photo-container">
             <div className="profile-photo">
-              <img
-                src="src\Profile.jpg"
-                alt="Parth Jagad"
-              />
+              <img src={profileImg} alt="Profile" />
             </div>
           </div>
 
@@ -299,11 +304,6 @@ export default function App() {
           
           {/* Top Row: Optional Company Logo Frame + Header Meta */}
           <div className="edu-header-row">
-            {/* If you have a company logo, uncomment this frame. Otherwise, keep it clean! */}
-            {/* <div className="edu-logo-container">
-              <img src="/src/promodome-logo.png" alt="Company Logo" className="edu-logo-img" />
-            </div> 
-            */}
             
             <div className="edu-title-details" style={{ width: "100%" }}>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>

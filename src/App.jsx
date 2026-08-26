@@ -13,17 +13,34 @@ const projects = [
   {
     title: "FoodDel",
     desc: "A full-featured food ordering web app with cart management, menu browsing, and a smooth checkout flow. Built with React for a fast, responsive UI.",
-    tech: ["React", "JavaScript", "REST API"," Node.js", "Express.js", "MongoDB", "Stripe", "JWT", "Tailwind CSS"],
+    tech: ["React", "JavaScript", "REST API"," Node.js", "Express.js", "MongoDB", "Stripe", "JWT", "Tailwind CSS","Github"],
     live: "https://food-delivery-7phs.vercel.app/",
     code: "https://github.com/parthjagad09/Food-Delivery",
   },
   {
     title: "Expense Tracker",
     desc: "A personal finance app to log income & expenses, with authentication, dashboards, and clean data visualization to track spending habits.",
-    tech: ["React", "Auth", "Tailwind CSS","Express.js","MongoDB", "Charts", "JavaScript"],
+    tech: ["React", "Auth", "Tailwind CSS","Express.js","MongoDB", "Charts", "JavaScript","Node.js","REST API"],
     live: "https://expense-tracker-k3a8.vercel.app/login",
     code: "https://github.com/parthjagad09/expense-tracker",
   },
+  {
+  title: "Footy Vision",
+  desc: "A full-stack football platform where users can explore player stats, European league data, and transfer news, create their own starting XI lineup, and get football predictions and insights through an interactive chatbot.",
+  tech: [
+  "React",
+  "Tailwind CSS",
+  "Express.js",
+  "Node.js",
+  "Git",
+  "Vue.js",
+  "REST API",
+  "JavaScript",
+  "MongoDB"
+],
+  live: "https://footy-vision.vercel.app/",
+  code: "https://github.com/parthjagad09/Footy-Vision",
+},
   {
     title: "AI-powered Finance Manager (Spendyx)",
     desc: "An intelligent personal finance dashboard that leverages AI to automatically categorize transactions, analyze spending patterns, and provide smart budgeting recommendations.",

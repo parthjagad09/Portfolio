@@ -18,6 +18,13 @@ const projects = [
     code: "https://github.com/parthjagad09/Food-Delivery",
   },
   {
+    title: "MedScan AI",
+    desc: "An AI-powered medical image diagnosis platform for Chest X-rays, Brain MRI, and Bone X-rays. Features deep learning-based predictions, Grad-CAM visual explainability, secure patient authentication, scan history, dashboard analytics, and downloadable PDF diagnostic reports.",
+    tech: ["React", "TypeScript", "JavaScript", "Python", "FastAPI", "REST API", "TensorFlow", "Keras", "PyTorch", "Scikit-learn", "NumPy", "Pillow", "Supabase", "PostgreSQL", "Tailwind CSS", "Vite", "GitHub"],
+    live: "",
+    code: "https://github.com/parthjagad09/MedScan",
+},
+  {
     title: "Expense Tracker",
     desc: "A personal finance app to log income & expenses, with authentication, dashboards, and clean data visualization to track spending habits.",
     tech: ["React", "Auth", "Tailwind CSS","Express.js","MongoDB", "Charts", "JavaScript","Node.js","REST API"],
@@ -64,7 +71,7 @@ const projects = [
 ];
 const experiences = [
   {
-    role: "Frontend Developer",
+    role: "Frontend Developer Intern",
     company: "PromoDome Digital, Mumbai, India",
     duration: "Dec 2024 — Feb 2025",
     points: [
@@ -79,24 +86,71 @@ const experiences = [
   }
 ];
 const skills = [
-  "React",
-  "Vue.js (2 & 3)",
-  "Tailwind CSS",
-  "JavaScript (ES6+)",
-  "Java",
-  "MongoDB",
-  "SQL",
-  "Node.js",
-  "Express.js",
-  "Stripe API",       
-  "JWT Auth",
-  "HTML5",
-  "CSS3",
-  "REST APIs",
-  "Git & GitHub",
-  "Responsive Design",
-  "Vite",
-  "Power BI",
+    // Programming Languages
+    "Python",
+    "Java",
+    "JavaScript (ES6+)",
+    "TypeScript",
+    "SQL",
+    "HTML5",
+    "CSS3",
+
+    // Frontend Development
+    "React.js",
+    "Next.js",
+    "Vue.js (2 & 3)",
+    "Tailwind CSS",
+    "Bootstrap",
+    "Responsive Design",
+    "Vite",
+
+    // Backend Development
+    "Node.js",
+    "Express.js",
+    "Flask",
+    "FastAPI",
+    "REST APIs",
+    "JWT Authentication",
+    "Stripe API",
+
+    // Databases
+    "MongoDB",
+    "MySQL",
+    "Supabase",
+    "PostgreSQL",
+
+    // AI & Machine Learning
+    "Machine Learning",
+    "Deep Learning",
+    "TensorFlow",
+    "Keras",
+    "PyTorch",
+    "Scikit-learn",
+    "LangChain",
+    "LangGraph",
+    "Anomaly Detection",
+    "Model Training",
+    "Model Evaluation",
+    "Grad-CAM",
+
+    // Data Science & Analytics
+    "Pandas",
+    "NumPy",
+    "Data Preprocessing",
+    "Data Cleaning",
+    "EDA",
+    "Data Modeling",
+    "Data Visualization",
+    "Power BI",
+    "Matplotlib",
+    "Seaborn",
+    "Microsoft Excel",
+
+    // Tools & Others
+    "Git",
+    "GitHub",
+    "SQLAlchemy",
+    "API Integration"
 ];
 const certifications = [
   {
@@ -257,7 +311,7 @@ export default function App() {
               onClick={(e) => {
                 e.preventDefault();
                 window.open(
-                  "https://drive.google.com/file/d/1EoAjaYjbw_nWpICNMJiRRIII5s4pC-lh/view",
+                  "https://drive.google.com/file/d/1pSe7UE8w91ek2QfdoJcGNxvJMiqp2t1j/view?usp=sharing",
                   "_blank"
                 );
               }}
